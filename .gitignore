@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Сборка PyInstaller
+build/
+dist/
+*.spec
+
+# Редакторы и ОС
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
